@@ -19,7 +19,8 @@ const types = {
   '.woff2': 'font/woff2',
   '.png': 'image/png',
   '.ico': 'image/x-icon',
-  '.map': 'application/json'
+  '.map': 'application/json',
+  '.mp4': 'video/mp4'
 };
 
 if (!fs.existsSync(site)) {
@@ -77,7 +78,8 @@ const seeds = [
   `${prefix}/05/`,
   `${prefix}/05/index.html`,
   `${prefix}/05/static-demo/bundle.json`,
-  `${prefix}/05/data/nc-counties.geojson`
+  `${prefix}/05/data/nc-counties.geojson`,
+  `${prefix}/demos/mycelium-capability-demos-1080p60.mp4`
 ];
 
 const visited = new Set();

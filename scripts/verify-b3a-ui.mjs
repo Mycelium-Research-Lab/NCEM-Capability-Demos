@@ -34,7 +34,8 @@ const types = {
   '.geojson': 'application/geo+json',
   '.woff2': 'font/woff2',
   '.png': 'image/png',
-  '.ico': 'image/x-icon'
+  '.ico': 'image/x-icon',
+  '.mp4': 'video/mp4'
 };
 
 if (!fs.existsSync(site)) {

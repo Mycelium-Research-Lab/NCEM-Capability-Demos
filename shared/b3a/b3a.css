@@ -780,6 +780,64 @@ a.hub-card {
   font-weight: 400;
 }
 
+.walkthrough {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 24px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 16px 16px 18px;
+}
+
+.walkthrough h2 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.walkthrough p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+.walkthrough a {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.walkthrough a:hover {
+  text-decoration: underline;
+}
+
+.walkthrough-player {
+  max-width: 42rem;
+  background: var(--command-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.walkthrough-player:focus-within {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.walkthrough video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--command-bg);
+  border: 0;
+}
+
+.walkthrough video:focus-visible {
+  outline: none;
+}
+
 .report-page .hub-list {
   list-style: none;
   padding: 0;
