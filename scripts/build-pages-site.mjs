@@ -81,11 +81,7 @@ copyPage('04-offline-plan-assistant', '04');
 
 writeFile('index.html', hubPage());
 copyB3a(path.join(site, 'b3a'));
-fs.mkdirSync(path.join(site, 'demos'), { recursive: true });
-fs.copyFileSync(
-  path.join(root, 'demos/mycelium-capability-demos-1080p60.mp4'),
-  path.join(site, 'demos/mycelium-capability-demos-1080p60.mp4')
-);
+fs.cpSync(path.join(root, 'demos'), path.join(site, 'demos'), { recursive: true });
 writeFile('.nojekyll', '');
 
 fs.mkdirSync(path.dirname(bundlePath), { recursive: true });
@@ -178,6 +174,7 @@ function hubPage() {
             controls
             preload="metadata"
             playsinline
+            poster="${PAGES_BASE}/demos/walkthrough-poster.png"
             width="1920"
             height="1080"
             aria-describedby="walkthrough-alt"

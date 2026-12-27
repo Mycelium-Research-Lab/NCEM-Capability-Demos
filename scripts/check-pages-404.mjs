@@ -79,7 +79,8 @@ const seeds = [
   `${prefix}/05/index.html`,
   `${prefix}/05/static-demo/bundle.json`,
   `${prefix}/05/data/nc-counties.geojson`,
-  `${prefix}/demos/mycelium-capability-demos-1080p60.mp4`
+  `${prefix}/demos/mycelium-capability-demos-1080p60.mp4`,
+  `${prefix}/demos/walkthrough-poster.png`
 ];
 
 const visited = new Set();
