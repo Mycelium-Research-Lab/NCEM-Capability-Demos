@@ -81,6 +81,11 @@ copyPage('04-offline-plan-assistant', '04');
 
 writeFile('index.html', hubPage());
 copyB3a(path.join(site, 'b3a'));
+fs.mkdirSync(path.join(site, 'demos'), { recursive: true });
+fs.copyFileSync(
+  path.join(root, 'demos/mycelium-capability-demos-1080p60.mp4'),
+  path.join(site, 'demos/mycelium-capability-demos-1080p60.mp4')
+);
 writeFile('.nojekyll', '');
 
 fs.mkdirSync(path.dirname(bundlePath), { recursive: true });
@@ -164,6 +169,33 @@ function hubPage() {
       <p>Sample and public data. These pages run from files in the browser.</p>
     </header>
     <main id="main-content">
+      <section class="walkthrough" aria-labelledby="walkthrough-heading">
+        <p class="micro-label">Walkthrough</p>
+        <h2 id="walkthrough-heading">Demo walkthrough</h2>
+        <p>A 59-second, 1080p60 tour of the five capability demos on the public GitHub Pages site.</p>
+        <div class="walkthrough-player">
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            width="1920"
+            height="1080"
+            aria-describedby="walkthrough-alt"
+          >
+            <source src="${PAGES_BASE}/demos/mycelium-capability-demos-1080p60.mp4" type="video/mp4">
+            The walkthrough video is not available in this browser.
+            <a href="${PAGES_BASE}/demos/mycelium-capability-demos-1080p60.mp4">Download the MP4 instead</a>.
+          </video>
+        </div>
+        <p id="walkthrough-alt">
+          The recording shows the Mycelium Research Lab capability-demo hub, Demos 1 through 4 sample reports, Demo 5 Hazard Risk Explorer, and closes on
+          mycelium-research-lab.github.io/NCEM-Capability-Demos with the official Mycelium Research Lab logo.
+          Native player controls support keyboard play, pause, seek, and volume.
+        </p>
+        <p>
+          <a href="${PAGES_BASE}/demos/mycelium-capability-demos-1080p60.mp4">Download the walkthrough (MP4, 1080p60)</a>
+        </p>
+      </section>
       <ul class="hub-grid">
         <li>
           <a class="hub-card" href="${PAGES_BASE}/01/index.html">

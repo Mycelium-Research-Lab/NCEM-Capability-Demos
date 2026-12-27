@@ -31,6 +31,13 @@ These are independent capability demonstrations. They are not affiliated with or
 
 The public site is https://mycelium-research-lab.github.io/NCEM-Capability-Demos/. The pages read the sample reports and the public county seed in the browser. Demos 1 through 4 show the sample reports. Demo 5 reads the public county seed and downloads Word and PDF reports in the browser. SQL Server, Entra ID, and edits still run from the local stack.
 
+## Demo Walkthrough Video
+
+A 59-second, 1080p60 tour of the five capability demos, closing on the public site URL and the Mycelium Research Lab logo.
+
+- In this repository: [demos/mycelium-capability-demos-1080p60.mp4](demos/mycelium-capability-demos-1080p60.mp4)
+- On GitHub Pages: https://mycelium-research-lab.github.io/NCEM-Capability-Demos/demos/mycelium-capability-demos-1080p60.mp4
+
 ## Quick start
 
 ```bash
