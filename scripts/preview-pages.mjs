@@ -15,6 +15,7 @@ const types = {
   '.svg': 'image/svg+xml',
   '.geojson': 'application/geo+json',
   '.woff2': 'font/woff2',
+  '.png': 'image/png',
   '.mp4': 'video/mp4'
 };
 
